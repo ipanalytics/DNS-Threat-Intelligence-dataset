@@ -20,7 +20,7 @@ DNS-Threat-Intelligence-dataset — это open-source-конвейер DNS-ан
   </a>
   <img alt="Dataset" src="https://img.shields.io/badge/dataset-DNS%20threat%20intel-2f6fbb">
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%2B-blue">
-  <img alt="License" src="https://img.shields.io/github/license/ipanalytics/DNS-Threat-Intelligence-dataset">
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 <p align="center">
@@ -400,7 +400,8 @@ uv run python -m compileall dnsintel scripts
 
 ## Лицензия
 
-MIT. См. [LICENSE](./LICENSE).
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+
 
 ---
 
